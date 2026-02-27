@@ -70,9 +70,8 @@ A professional web-based intelligence test platform:
 
 ## 📫 Contact
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: (add your link here)
-- Email: (add your professional email)
+- GitHub: https://github.com/cortins-05
+- [LinkedIn](https://www.linkedin.com/in/lucas-ortins-m%C3%A9ndez-15b749324/)
 
 ---
 
