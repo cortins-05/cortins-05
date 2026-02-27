@@ -2,8 +2,8 @@
 <h3 align="center">Junior Full-Stack Web Developer | DAW Student | Building real-world projects</h3>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+  <a href="https://github.com/cortins-05">
+    <img src="https://komarev.com/ghpvc/?username=cortins-05&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
   </a>
 </p>
 
